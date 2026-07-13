@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+
+# Generated analysis products
+outputs/*
+!outputs/.gitkeep
+sim_data/
+MCMC_results/
+mcmc_results/
+*.npy
+*.npz
+*.pkl
+*.h5
+*.hdf5
+*.fits
+*.csv
+
+# Secrets and local configuration
+.env
+.env.*
+*.key

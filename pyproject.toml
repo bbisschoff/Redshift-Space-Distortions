@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synthetic-rsd-reconstruction-pipeline"
+version = "0.1.0"
+description = "Synthetic anisotropic power-spectrum, multipole and reconstruction portfolio project"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  {name = "Brandon Bisschoff"}
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+notebook = [
+  "jupyterlab>=4",
+  "ipykernel>=6",
+]
+full = [
+  "camb>=1.5",
+  "emcee>=3.1",
+  "getdist>=1.4",
+  "numba>=0.57",
+  "jupyterlab>=4",
+  "ipykernel>=6",
+]
+dev = [
+  "pytest>=7",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
